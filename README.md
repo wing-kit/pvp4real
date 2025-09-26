@@ -45,6 +45,13 @@ pip install git+https://github.com/metadriverse/metadrive.git
 ```
 
 
+## Unitree Go2 Demo Tutorial
+
+For a concise, practical guide on training in simulation and running a demo on a Unitree Go2 robot (sim-to-real workflow, safety checklist, deployment options), see:
+
+- [docs/unitree_go2_demo.md](docs/unitree_go2_demo.md)
+
+
 ## Launch Experiments
 
 You can find the scripts to launch a batch of experiments in the [`./scripts`](./scripts) folder. Call them by:
